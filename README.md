@@ -1,5 +1,8 @@
-## Hi there 👋
+## Hi All 👋
 
+My Name **Alferli Sepriandi**, you can call me **Mas al**, or **Uda Al**
+
+I am Data Scientiest Enthusiast
 <!--
 **MasAl04/MasAl04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
